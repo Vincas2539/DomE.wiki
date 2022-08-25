@@ -1,1 +1,1 @@
-Welcome to the DomE wiki!
+Bem-vindo à Wiki da DomE!
