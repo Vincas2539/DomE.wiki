@@ -1,4 +1,4 @@
-# Fronteiras do negócio:
+# Fronteiras do negócio
 * Prestador de serviços:
 > * Realizar atividades domésticas.
 
