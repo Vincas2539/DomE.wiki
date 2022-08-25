@@ -3,13 +3,13 @@ A DomE tem o objetivo de conectar, pessoas interessadas em ter suas atividades d
 
 # Quem somos:
 **Vincenzo Alberice**
-TIA: 32135661
+TIA: 32135661<br>
 [Curriculo]
 
 **Thales Lopes**
-TIA: 32135513
+TIA: 32135513<br>
 [Curriculo]
 
 **Victor Fernandes**
-TIA: 32163967
+TIA: 32163967<br>
 [Curriculo]
