@@ -4,12 +4,12 @@ A DomE tem o objetivo de conectar, pessoas interessadas em ter suas atividades d
 # Equipe
 **Vincenzo Alberice**
 TIA: 32135661<br>
-[Curriculo]
+Diretor criativo e sócio fundador do projeto DomE, atualmente cursando Ciências da computação na Universidade Presbiteriana Mackenzie.
 
 **Thales Lopes**
 TIA: 32135513<br>
-[Curriculo]
+Sócio fundador do projeto DomE
 
 **Victor Fernandes**
 TIA: 32163967<br>
-[Curriculo]
+Sócio fundador do projeto DomE
