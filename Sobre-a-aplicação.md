@@ -1,10 +1,13 @@
-# Fronteiras do negócio
-* Prestador de serviços:
-> * Realizar atividades domésticas.
+# Atividades do negocio
 
-* Contratante:
+
+* **Sistema:**
+> * 
+
+* **Contratante:**
 > * Enviar pedidos de serviços à aplicação;
 > * Realizar pagamentos.
+
 
 
 ## Modelo do negócio
