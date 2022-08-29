@@ -8,7 +8,7 @@ Diretor criativo e sócio fundador do projeto DomE, atualmente cursando Ciência
 
 **Thales Lopes**
 TIA: 32135513<br>
-Sócio fundador do projeto DomE
+Sócio fundador do projeto DomE e aluno de Ciências da Computação na Universidade Presbiteriana Mackenzie.
 
 **Victor Fernandes**
 TIA: 32163967<br>
