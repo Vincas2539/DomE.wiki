@@ -5,7 +5,7 @@
 > * Indica que o serviço foi finalizado;
 > * Realizar pagamentos.
 
-* **Sistema:**
+* **DomE:**
 > * Recebe pedido de serviço e envia para diversos prestadores na região com indicação de valor;
 > * Envia as informações do contratante para o prestador escolhido;
 > * Recebe pagamento e envia para o prestador;
