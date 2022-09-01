@@ -18,4 +18,4 @@
 
 
 ## Modelo do negócio
-![image](https://user-images.githubusercontent.com/108551966/187088453-087543ab-28ae-44e1-a4f4-b0caccbc3848.png)
+![image](https://user-images.githubusercontent.com/108551966/187982107-858f86fd-4c44-4167-b559-b620d98e2844.png)
