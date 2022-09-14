@@ -1,4 +1,4 @@
-# Atividades do negocio
+# Atividades do negócio
 * **Contratante:**
 > * Enviar pedidos de serviços à aplicação;
 > * Aceita proposta;
