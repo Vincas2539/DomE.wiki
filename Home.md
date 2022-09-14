@@ -11,6 +11,6 @@ geral sobre o projeto.
 1. [Dados da empresa](https://github.com/Vincas2539/DomE/wiki/Dados-da-empresa)<br>
 1.1. [Quem somos](https://github.com/Vincas2539/DomE/wiki/Dados-da-empresa#quem-somos)<br>
 1.2. [Equipe](https://github.com/Vincas2539/DomE/wiki/Dados-da-empresa#equipe)<br>
-2. [Sobre a aplicação](https://github.com/Vincas2539/DomE/wiki/Sobre-a-aplica%C3%A7%C3%A3o)<br>
+2. [Entendendo o cenário de negócio da aplicação](https://github.com/Vincas2539/DomE/wiki/Sobre-a-aplica%C3%A7%C3%A3o)<br>
 2.1. [Atividade do negócio](https://github.com/Vincas2539/DomE/wiki/Sobre-a-aplica%C3%A7%C3%A3o#atividades-do-negocio)<br>
 2.2. [Modelo do negócio](https://github.com/Vincas2539/DomE/wiki/Sobre-a-aplica%C3%A7%C3%A3o#modelo-do-neg%C3%B3cio)<br>
