@@ -18,6 +18,6 @@
 
 ## Especificação
 
-### Atores
+**Atores**
 
-### Casos de uso
+**Casos de uso**
