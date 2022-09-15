@@ -1,3 +1,4 @@
+# Sumario
 1. [Dados da empresa](https://github.com/Vincas2539/DomE/wiki/Dados-da-empresa)<br>
 1.1. [Quem somos](https://github.com/Vincas2539/DomE/wiki/Dados-da-empresa#quem-somos)<br>
 1.2. [Equipe](https://github.com/Vincas2539/DomE/wiki/Dados-da-empresa#equipe)<br>
