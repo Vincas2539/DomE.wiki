@@ -1,7 +1,7 @@
 # Sumario
 1. [**Descrição da aplicação**](https://github.com/Vincas2539/DomE/wiki/A-aplica%C3%A7%C3%A3o#descri%C3%A7%C3%A3o)<br>
 2. [**Equipe**](https://github.com/Vincas2539/DomE/wiki/Equipe)<br>
-3. [**Entendendo o cenário de negócio da aplicação**](https://github.com/Vincas2539/DomE/wiki/Sobre-a-aplica%C3%A7%C3%A3o)<br>
+3. [**Entendendo o cenário de negócio da aplicação**](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o)<br>
 3.1. [Atividades do negócio](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o#atividades-do-neg%C3%B3cio)<br>
 3.2. [Modelo do negócio](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o#modelo-do-neg%C3%B3cio)<br>
 4. [**Construção do diagrama dos casos de uso**](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso)<br>
