@@ -2,6 +2,7 @@
 * Contratante
 * Prestador de serviço
 
+
 ## Listagem dos processos de cada ator
 * Contratante:
   * Enviar pedidos de serviços à aplicação;
@@ -18,7 +19,12 @@
 
 
 ## Especificação
-
+| Ator | Descrição |
+| --- | --- |
+| Contratante | Usuário que busca um prestador para realizar um serviço em sua casa |
+| Prestador | Usuário disponivel para a realização dos serviços domésticos |
+---
 **Atores**
 
+---
 **Casos de uso**
