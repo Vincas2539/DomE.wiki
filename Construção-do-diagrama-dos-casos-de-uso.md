@@ -26,3 +26,11 @@
 | Prestador | Usuário disponivel para a realização dos serviços domésticos |
 ---
 **Casos de uso**
+| Caso de uso | Ator | Descrição |
+| :---: | :---: | --- |
+| Enviar pedidos de serviços à aplicação | Contratante | O contratante envia um pedido detalhado com imagem para o aplicativo e aguarda os prestadores respoderem com os preços que desejam receber |
+| Verificar estados dos serviços | Contratante | O contratante pode verificar o estado do pedido atual para ver se já foi respondido pelos prestadores com os valores |
+| Ver o histórico de serviços contratados | Contratante | O usuário também pode verificar os serviços que foram prestados e finalizados |
+| Receber pedido de serviço e precifica o serviço | Prestador | Vários prestadores recebem o pedido de serviço e precificam de acordo com seus critérios |
+| Verificar estado dos serviços | Prestador | Os prestadores podem verificar se os serviços que foram precificados, foram aceitos ou recusados |
+| Ver o histórico de serviços prestados | Prestador | O usuário também pode verificar os serviços que foram prestados e finalizados |
