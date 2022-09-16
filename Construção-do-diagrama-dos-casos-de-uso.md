@@ -19,12 +19,12 @@
 
 
 ## Especificação
+
+---
+**Atores**
 | Ator | Descrição |
 | --- | --- |
 | Contratante | Usuário que busca um prestador para realizar um serviço em sua casa |
 | Prestador | Usuário disponivel para a realização dos serviços domésticos |
----
-**Atores**
-
 ---
 **Casos de uso**
