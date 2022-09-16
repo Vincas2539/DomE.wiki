@@ -6,33 +6,6 @@ Dessa forma, é apresentado o comportamento externo do sistema, descrevendo tamb
 requisitos não funcionais, restrições de projeto ou outros fatores que dão uma visão
 geral sobre o projeto.
 
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "id": 1,
-      "properties": {
-        "ID": 0
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-              [-60,3],
-              [-75,-5],
-              [-55,-35],
-              [-40,-20],
-              [-35,-5]
-          ]
-        ]
-      }
-    }
-  ]
-}
-```
-
 ### Páginas da wiki
 1. [**Descrição da aplicação**](https://github.com/Vincas2539/DomE/wiki/A-aplica%C3%A7%C3%A3o#descri%C3%A7%C3%A3o)<br>
 2. [**Equipe**](https://github.com/Vincas2539/DomE/wiki/Equipe)<br>
