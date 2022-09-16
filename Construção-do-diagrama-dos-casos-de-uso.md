@@ -19,8 +19,6 @@
 
 
 ## Especificação
-
----
 **Atores**
 | Ator | Descrição |
 | --- | --- |
