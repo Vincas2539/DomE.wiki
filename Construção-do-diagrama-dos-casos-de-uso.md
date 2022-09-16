@@ -18,7 +18,7 @@
 ![image](https://user-images.githubusercontent.com/108551966/190516301-12caf68e-1b57-4637-9a59-eba75841d50b.png)
 
 
-## Especificação
+## Explicação
 **Atores**
 | Ator | Descrição |
 | --- | --- |
