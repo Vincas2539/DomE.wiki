@@ -8,8 +8,10 @@ geral sobre o projeto.
 
 ```mermaid
 graph TD;
-    Cliente-->Prestador;
-    Prestador-->Cliente;
+    Cliente-->Sistema;
+    Sistema-->Prestador;
+    Prestador-->Sistema;
+    Sistema-->Cliente;
 ```
 
 ### Páginas da wiki
