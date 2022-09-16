@@ -6,14 +6,6 @@ Dessa forma, é apresentado o comportamento externo do sistema, descrevendo tamb
 requisitos não funcionais, restrições de projeto ou outros fatores que dão uma visão
 geral sobre o projeto.
 
-```mermaid
-graph TD;
-    Cliente-->Sistema;
-    Sistema-->Prestador;
-    Prestador-->Sistema;
-    Sistema-->Cliente;
-```
-
 ```geojson
 {
   "type": "FeatureCollection",
@@ -28,11 +20,11 @@ graph TD;
         "type": "Polygon",
         "coordinates": [
           [
-              [-90,35],
-              [-90,30],
-              [-85,30],
-              [-85,35],
-              [-90,35]
+              [-60,3],
+              [-75,-5],
+              [-55,-35],
+              [-40,-20],
+              [-35,-5]
           ]
         ]
       }
