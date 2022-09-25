@@ -2,10 +2,10 @@
 
 | Identificador | UC001 |
 | ------------- | ------------- |
-| Nome | - |
-| Atores | - |
-| Sumário | - |
-| Complexidade | - |
+| Nome | Solicitar serviço |
+| Atores | Contratante  |
+| Sumário | O contratante solicita um serviço |
+| Complexidade | Alto |
 | Pré condições  | - |
 | Pós condições  | - |
 | Pontos de inclusão | Não há  |
@@ -28,5 +28,5 @@
 ### Fluxo alternativo - Passo 7 
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
-| O contratante nega o preço do serviço | - |
-| - | O sistema dá fim à solicitação |
+| 7. O contratante nega o preço do serviço | - |
+| - | 8. O sistema dá fim à solicitação |
