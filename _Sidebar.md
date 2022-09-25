@@ -11,4 +11,4 @@
 5. [Especificação dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)<br>
 5.1. [UC001 - Enviar pedido de serviço](https://github.com/Vincas2539/DomE/wiki/Enviar-pedido-de-servi%C3%A7o)<br>
 5.2. [UC002 - Receber pedido e precificar](https://github.com/Vincas2539/DomE/wiki/Receber-pedido)<br>
-5.3. [UC003 - Verificar histórico de serviço](https://github.com/Vincas2539/DomE/wiki/Verificar-hist%C3%B3rico-de-servi%C3%A7o)<br>
+5.3. [UC003 - Verificar estado do serviço](https://github.com/Vincas2539/DomE/wiki/Verificar-hist%C3%B3rico-de-servi%C3%A7o)<br>
