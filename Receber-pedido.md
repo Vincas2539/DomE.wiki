@@ -21,7 +21,7 @@
 | 6. Recebe a notificação de que o serviço foi aceito<br> 7. Realiza o serviço para o contratante<br> 8. Indica que o serviço foi finalizado | - |
 | - | 9. O sistema recebe a indicação de serviço finalizado, de ambas as partes, e paga o prestador |
 
-### Fluxo alternativo - Passo 5 
+### Fluxo alternativo - Passo 6 
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | 6. Recebe a notificação de que outro prestador foi aceito | - |
