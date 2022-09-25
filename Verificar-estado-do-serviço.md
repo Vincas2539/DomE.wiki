@@ -13,8 +13,8 @@
 
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
-| - | - |
-| - | - |
+| 1. O contratante solicita um serviço | - |
+| - | 2. O sistema libera o status do pedido feito |
 | - | - |
 | - | - |
 | - | - |
