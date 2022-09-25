@@ -9,7 +9,7 @@
 | **Pré condições**  | Não pode estar realizando um serviço, e o usuário deve estar logado no sistema |
 | **Pós condições**  | Envia o preço para o sistema |
 | **Pontos de inclusão** | Não há  |
-| **Pontos de extensão** | Não há |
+| **Pontos de extensão** | UC001 |
 
 ### Fluxo Principal
 | **Ações do ator** | **Ações do sistema** |
