@@ -14,13 +14,8 @@
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
 | 1. O contratante solicita um serviço | - |
-| - | 2. O sistema recebe a solicitação de serviço |
-| - | 3. O sistema encaminha a solicitação para diversos prestadores |
-| - | 4. O sistema espera a resposta do UC002  |
-| - | 5. O sistema envia o preço do serviço para o contratante |
-| 6. O contratante recebe o preço do serviço | - |
-| 7. O contratante aceita o preço do serviço | - |
-| 8. O contratante envia o pagamento do serviço ao sistema | - |
+| - | 2. O sistema recebe a solicitação de serviço<br> 3. O sistema encaminha a solicitação para diversos prestadores<br> 4. O sistema espera a resposta do UC002<br> 5. O sistema envia o preço do serviço para o contratante |
+| 6. O contratante recebe o preço do serviço<br> 7. O contratante aceita o preço do serviço<br> 8. O contratante envia o pagamento do serviço ao sistema | - |
 | - | 9. O sistema recebe o pagamento do serviço |
 | 10. O contratante sinaliza o término do serviço | - |
 | - | 11. O sistema dá fim à solicitação |
