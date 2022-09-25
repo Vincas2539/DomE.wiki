@@ -7,6 +7,7 @@ requisitos não funcionais, restrições de projeto ou outros fatores que dão u
 geral sobre o projeto.
 
 ### Páginas da wiki
+# Sumario
 1. [**Descrição da aplicação**](https://github.com/Vincas2539/DomE/wiki/A-aplica%C3%A7%C3%A3o#descri%C3%A7%C3%A3o)<br>
 2. [**Equipe**](https://github.com/Vincas2539/DomE/wiki/Equipe)<br>
 3. [**Entendendo o cenário de negócio da aplicação**](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o)<br>
@@ -16,4 +17,7 @@ geral sobre o projeto.
 4.1. [Identificado os atores](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#identificado-os-atores)<br>
 4.2. [Listagem dos processos de cada ator](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#listagem-dos-processos-de-cada-ator)<br>
 4.3. [Diagrama dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#diagrama-dos-casos-de-uso)<br>
-4.4. [Explicação](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#especifica%C3%A7%C3%A3o)<br>
+5. [Especificação dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)<br>
+5.1. [UC001 - Enviar pedido de serviço](https://github.com/Vincas2539/DomE/wiki/Enviar-pedido-de-servi%C3%A7o)<br>
+5.2. [UC002 - Receber pedido e precificar](https://github.com/Vincas2539/DomE/wiki/Receber-pedido)<br>
+5.3. [UC003 - Verificar histórico de serviço](https://github.com/Vincas2539/DomE/wiki/Verificar-hist%C3%B3rico-de-servi%C3%A7o)<br>
