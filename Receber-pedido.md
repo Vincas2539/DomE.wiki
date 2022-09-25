@@ -1,18 +1,18 @@
 ### Caso de Uso Receber pedido - Visão Prestador
 
-| *Identificador* | *UC002* |
+| **Identificador** | **UC002** |
 | ------------- | ------------- |
-| *Nome* | Receber pedidos |
-| *Atores* | Prestador |
-| *Sumário* | O prestador recebe o pedido de serviço e precifica |
-| *Complexidade* | Alto |
-| *Pré condições*  | Não pode estar realizando um serviço, e o usuário deve estar logado no sistema |
-| *Pós condições*  | Envia o preço para o sistema |
-| *Pontos de inclusão* | Não há  |
-| *Pontos de extensão* | Não há |
+| **Nome** | Receber pedidos |
+| **Atores** | Prestador |
+| **Sumário** | O prestador recebe o pedido de serviço e precifica |
+| **Complexidade** | Alto |
+| **Pré condições**  | Não pode estar realizando um serviço, e o usuário deve estar logado no sistema |
+| **Pós condições**  | Envia o preço para o sistema |
+| **Pontos de inclusão** | Não há  |
+| **Pontos de extensão** | Não há |
 
 ### Fluxo Principal
-| *Ações do ator* | *Ações do sistema* |
+| **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | - | 1. O sistema encaminha a solicitação de um pedido realizado para os prestadores recebido do UC001 |
 | 2. Verifica o serviço e precifica de acordo com os seus parâmetros | - |
@@ -22,7 +22,7 @@
 | - | 9. O sistema recebe a indicação de serviço finalizado, de ambas as partes, e paga o prestador |
 
 ### Fluxo alternativo - Passo 5 
-| *Ações do ator* | *Ações do sistema* |
+| **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | 6. Recebe a notificação de que outro prestador foi aceito | - |
 | - | 7. Sistema volta para o passo 1 |
