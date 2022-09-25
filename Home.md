@@ -17,7 +17,7 @@ geral sobre o projeto.
 4.1. [Identificado os atores](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#identificado-os-atores)<br>
 4.2. [Listagem dos processos de cada ator](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#listagem-dos-processos-de-cada-ator)<br>
 4.3. [Diagrama dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#diagrama-dos-casos-de-uso)<br>
-5. [Especificação dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)<br>
+5. [**Especificação dos casos de uso**](https://github.com/Vincas2539/DomE/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)<br>
 5.1. [UC001 - Enviar pedido de serviço](https://github.com/Vincas2539/DomE/wiki/Enviar-pedido-de-servi%C3%A7o)<br>
 5.2. [UC002 - Receber pedido e precificar](https://github.com/Vincas2539/DomE/wiki/Receber-pedido)<br>
 5.3. [UC003 - Verificar estado do serviço](https://github.com/Vincas2539/DomE/wiki/Verificar-estado-do-servi%C3%A7o)<br>
