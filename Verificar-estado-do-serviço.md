@@ -13,10 +13,10 @@
 
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
-| 1. O contratante verifica o estado do serviço | - |
+| 1. O contratante requisita o estado do serviço | - |
 | - | 2. O sistema mostra o estado do serviço para o contratante |
-| - | - |
-| - | - |
+| 3. O contratante verifica o estado do serviço | - |
+| - | 4. Encerra o fluxo |
 | - | - |
 | - | - |
 
