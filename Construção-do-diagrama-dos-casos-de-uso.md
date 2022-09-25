@@ -33,4 +33,5 @@
 
 
 ## Diagrama dos casos de uso
-![image](https://user-images.githubusercontent.com/108551966/190516301-12caf68e-1b57-4637-9a59-eba75841d50b.png)
+![image](https://user-images.githubusercontent.com/108551966/192166240-ab7a2e96-b197-49c8-8401-1b098eb25aec.png)
+
