@@ -7,7 +7,7 @@ requisitos não funcionais, restrições de projeto ou outros fatores que dão u
 geral sobre o projeto.
 
 ### Páginas da wiki
-# Sumario
+# Sumário
 1. [**Descrição da aplicação**](https://github.com/Vincas2539/DomE/wiki/A-aplica%C3%A7%C3%A3o#descri%C3%A7%C3%A3o)<br>
 2. [**Equipe**](https://github.com/Vincas2539/DomE/wiki/Equipe)<br>
 3. [**Entendendo o cenário de negócio da aplicação**](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o)<br>
