@@ -7,7 +7,7 @@
 | Sumário | O contratante solicita um serviço |
 | Complexidade | Alto |
 | Pré condições  | O usuário deve estar logado no sistema |
-| Pós condições  | - |
+| Pós condições  | Não há |
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | UC002 |
 
