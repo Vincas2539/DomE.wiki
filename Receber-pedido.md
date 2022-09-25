@@ -5,7 +5,7 @@
 | **Nome** | Receber pedidos |
 | **Atores** | Prestador |
 | **Sumário** | O prestador recebe o pedido de serviço e precifica |
-| **Complexidade** | Alto |
+| **Complexidade** | Alta |
 | **Pré condições**  | Não pode estar realizando um serviço, e o usuário deve estar logado no sistema |
 | **Pós condições**  | Envia o valor para o prestador |
 | **Pontos de inclusão** | Não há |
