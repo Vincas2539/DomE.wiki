@@ -1,4 +1,4 @@
-### Caso de Uso Verificar histórico de serviço - Visão Contratante
+### Caso de Uso Verificar estado do serviço - Visão Contratante
 
 | Identificador | UC003 |
 | ------------- | ------------- |
