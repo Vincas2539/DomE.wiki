@@ -20,7 +20,7 @@
 | - | - |
 | - | - |
 
-### _**Fluxo alternativo - Passo x**_ 
+### _**Fluxo alternativo - Passo -**_ 
 | _**Ações do ator**_ | _**Ações do sistema**_ |
 | ------------- | ------------- |
 | - | - |
