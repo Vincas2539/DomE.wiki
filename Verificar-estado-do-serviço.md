@@ -4,7 +4,7 @@
 | ------------- | ------------- |
 | **_Nome_** | Verificar estado do serviço |
 |**_Atores_** | Contratante |
-| **_Sumário_** | O contratante verifica o estado serviço |
+| **_Sumário_** | O contratante verifica o estado do serviço |
 | **_Complexidade_** | - |
 | **_Pré condições_**  | - |
 | **_Pós condições_**  | - |
