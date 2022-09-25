@@ -9,3 +9,4 @@
 4.2. [Listagem dos processos de cada ator](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#listagem-dos-processos-de-cada-ator)<br>
 4.3. [Diagrama dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#diagrama-dos-casos-de-uso)<br>
 4.4. [Explicação](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#especifica%C3%A7%C3%A3o)<br>
+5. [Especificação dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)<br>
