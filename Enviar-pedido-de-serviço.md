@@ -9,7 +9,7 @@
 | Pré condições  | O usuário deve estar logado no sistema |
 | Pós condições  | - |
 | Pontos de inclusão | Não há  |
-| Pontos de extensão | UC002, UC003 |
+| Pontos de extensão | UC002 |
 
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
