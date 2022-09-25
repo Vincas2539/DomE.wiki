@@ -1,6 +1,6 @@
-### Caso de Uso Solicitar - Visão Usuário
+### Caso de Uso Receber pedido - Visão Prestador
 
-| Identificador | UC00X |
+| Identificador | UC002 |
 | ------------- | ------------- |
 | Nome | - |
 | Atores | - |
