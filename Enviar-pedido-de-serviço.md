@@ -18,7 +18,7 @@
 | 6. O contratante recebe o preço do serviço<br> 7. O contratante aceita o preço do serviço<br> 8. O contratante envia o pagamento do serviço ao sistema | - |
 | - | 9. O sistema recebe o pagamento do serviço |
 | 10. O contratante sinaliza o término do serviço | - |
-| - | 11. O sistema dá fim à solicitação |
+| - | 11. O sistema dá fim à solicitação<br> 12. Encerra o fluxo
 
 ### Fluxo alternativo - Passo 7 
 | Ações do contratante | Ações do sistema |
