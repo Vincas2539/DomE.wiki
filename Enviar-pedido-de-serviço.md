@@ -11,6 +11,7 @@
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | UC002 |
 
+### Fluxo Principal
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
 | 1. O contratante solicita um serviço | - |
