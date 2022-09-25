@@ -19,8 +19,3 @@
 | - | 4. Encerra o fluxo |
 | - | - |
 | - | - |
-
-### _**Fluxo alternativo - Passo -**_ 
-| _**Ações do ator**_ | _**Ações do sistema**_ |
-| ------------- | ------------- |
-| - | - |
