@@ -7,20 +7,22 @@
 | Sumário | O prestador recebe o pedido de serviço e precifica |
 | Complexidade | Alto |
 | Pré condições  | Não pode estar realizando um serviço, e o usuário deve estar logado no sistema |
-| Pós condições  | Gerado  |
+| Pós condições  | Envia o preço para o sistema |
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | Não há |
 
+### Fluxo Principal
 | Ações do ator | Ações do sistema |
 | ------------- | ------------- |
-| - | - |
-| - | - |
-| - | - |
-| - | - |
-| - | - |
-| - | - |
+| - | 1. O sistema encaminha a solicitação de um pedido realizado para os prestadores recebido do UC001 |
+| 2. Verifica o serviço e precifica de acordo com os seus parâmetros | - |
+| - | 3. Recebe diversas precificações de diversos prestadores<br> 4. Filtra os preços e volta para o UC001 |
+| - | 5. Envia para o contratante que a sua proposta foi aceita, juntamente das informações do contratante |
+| 6. Recebe a notificação de que o serviço foi aceito<br> 7. Realiza o serviço para o contratante<br> 8. Indica que o serviço foi finalizado | - |
+| - | 9. O sistema recebe a indicação de serviço finalizado, de ambas as partes, e paga o prestador |
 
-### Fluxo alternativo - Passo x 
+### Fluxo alternativo - Passo 5 
 | Ações do ator | Ações do sistema |
 | ------------- | ------------- |
-| - | - |
+| 6. Recebe a notificação de que outro prestador foi aceito | - |
+| - | 7. Sistema volta para o passo 1 |
