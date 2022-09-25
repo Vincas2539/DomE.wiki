@@ -19,10 +19,10 @@
 | - | 3. O sistema recebe diversas precificações de diversos prestadores<br> 4. Filtra os preços e volta para o UC001 |
 | - | 5. O sistema envia para o contratante que a sua proposta foi aceita, juntamente das informações do contratante |
 | 6. O ator recebe a notificação de que o serviço foi aceito<br> 7. Realiza o serviço para o contratante<br> 8. Indica que o serviço foi finalizado | - |
-| - | 9. O sistema recebe a indicação de serviço finalizado, de ambas as partes, e paga o prestador |
+| - | 9. O sistema recebe a indicação de serviço finalizado, de ambas as partes, e paga o prestador e encerra o fluxo |
 
 ### Fluxo alternativo - Passo 6 
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
-| 6. Recebe a notificação de que outro prestador foi aceito | - |
-| - | 7. Sistema volta para o passo 1 |
+| 6. O ator recebe a notificação de que outro prestador foi aceito | - |
+| - | 7. Sistema volta para o passo 1 ou encerra o fluxo |
