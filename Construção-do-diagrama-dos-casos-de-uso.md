@@ -14,7 +14,7 @@
   * Verificar o estado dos serviços;
   * Ver o histórico de serviços prestados.
 
-## Explicação
+## Dicionário de dados
 **Atores**
 | Ator | Descrição |
 | :---: | :---: |
