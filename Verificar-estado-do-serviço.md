@@ -1,17 +1,17 @@
 ### Caso de Uso Verificar estado do serviço - Visão Contratante
 
-| Identificador | UC003 |
+| **_Identificador_** | _**UC003**_ |
 | ------------- | ------------- |
-| Nome | - |
-| Atores | - |
-| Sumário | - |
-| Complexidade | - |
-| Pré condições  | - |
-| Pós condições  | - |
-| Pontos de inclusão | Não há  |
-| Pontos de extensão | Não há |
+| **_Nome_** | Verificar estado do serviço |
+|**_Atores_** | Contratante |
+| **_Sumário_** | O contratante verifica o estado serviço |
+| **_Complexidade_** | - |
+| **_Pré condições_**  | - |
+| **_Pós condições_**  | - |
+| **_Pontos de inclusão_** | Não há  |
+| **_Pontos de extensão_** | Não há |
 
-| Ações do ator | Ações do sistema |
+| **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
 | - | - |
 | - | - |
@@ -20,7 +20,7 @@
 | - | - |
 | - | - |
 
-### Fluxo alternativo - Passo x 
-| Ações do ator | Ações do sistema |
+### _**Fluxo alternativo - Passo x**_ 
+| _**Ações do ator**_ | _**Ações do sistema**_ |
 | ------------- | ------------- |
 | - | - |
