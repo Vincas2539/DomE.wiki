@@ -11,6 +11,7 @@
 | **_Pontos de inclusão_** | Não há |
 | **_Pontos de extensão_** | Não há |
 
+### Fluxo Principal
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
 | 1. O contratante requisita o estado do serviço | - |
