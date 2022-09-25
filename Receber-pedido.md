@@ -7,8 +7,8 @@
 | **Sumário** | O prestador recebe o pedido de serviço e precifica |
 | **Complexidade** | Alto |
 | **Pré condições**  | Não pode estar realizando um serviço, e o usuário deve estar logado no sistema |
-| **Pós condições**  | Envia o preço para o sistema |
-| **Pontos de inclusão** | Não há  |
+| **Pós condições**  | Envia o valor para o prestador |
+| **Pontos de inclusão** | Não há |
 | **Pontos de extensão** | UC001 |
 
 ### Fluxo Principal
