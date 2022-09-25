@@ -1,6 +1,6 @@
 ### Caso de Uso Verificar histórico de serviço - Visão Contratante
 
-| Identificador | UC00X |
+| Identificador | UC003 |
 | ------------- | ------------- |
 | Nome | - |
 | Atores | - |
