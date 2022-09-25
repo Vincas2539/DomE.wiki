@@ -6,7 +6,7 @@
 | Atores | Contratante  |
 | Sumário | O contratante solicita um serviço |
 | Complexidade | Alto |
-| Pré condições  | - |
+| Pré condições  | O usuário deve estar logado no sistema |
 | Pós condições  | - |
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | UC002, UC003 |
