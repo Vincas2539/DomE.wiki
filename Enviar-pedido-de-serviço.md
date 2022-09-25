@@ -5,7 +5,7 @@
 | Nome | Solicitar serviço |
 | Atores | Contratante  |
 | Sumário | O contratante solicita um serviço |
-| Complexidade | Alto |
+| Complexidade | Alta |
 | Pré condições  | O usuário deve estar logado no sistema |
 | Pós condições  | Não há |
 | Pontos de inclusão | Não há  |
