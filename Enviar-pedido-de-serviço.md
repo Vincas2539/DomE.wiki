@@ -9,7 +9,7 @@
 | Pré condições  | - |
 | Pós condições  | - |
 | Pontos de inclusão | Não há  |
-| Pontos de extensão | Não há |
+| Pontos de extensão | UC002 |
 
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
