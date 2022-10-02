@@ -33,6 +33,7 @@
 
 
 ## Diagrama dos casos de uso
-![image](https://user-images.githubusercontent.com/108551966/192166255-e611665e-0bb5-4ec5-9945-7421bfdb6235.png)
+![image](https://user-images.githubusercontent.com/108551966/193477996-b6d3bbee-acfe-4499-8546-51a9a5ab9fd9.png)
+
 
 
