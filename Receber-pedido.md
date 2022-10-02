@@ -26,3 +26,5 @@
 | ------------- | ------------- |
 | 6. O ator recebe a notificação de que outro prestador foi aceito | - |
 | - | 7. Sistema volta para o passo 1 ou encerra o fluxo |
+
+### Prototipo
