@@ -30,6 +30,7 @@
 | Receber pedido de serviço e precifica o serviço | Prestador | Vários prestadores recebem o pedido de serviço e precificam de acordo com seus critérios |
 | Verificar estado dos serviços | Prestador | Os prestadores podem verificar se os serviços que foram precificados, foram aceitos ou recusados |
 | Ver o histórico de serviços prestados | Prestador | O usuário também pode verificar os serviços que foram prestados e finalizados |
+| Mapeamento da casa | Contratante | O usuário deve mapear a sua casa para poder selecionar o comodo ao contratar um serviço |
 
 
 ## Diagrama dos casos de uso
