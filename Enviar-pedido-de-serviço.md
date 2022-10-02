@@ -26,3 +26,5 @@
 | ------------- | ------------- |
 | 7. O contratante nega o preço do serviço | - |
 | - | 8. O sistema dá fim à solicitação |
+
+### Prototipo
