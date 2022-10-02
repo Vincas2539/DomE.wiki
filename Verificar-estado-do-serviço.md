@@ -18,7 +18,5 @@
 | - | 2. O sistema mostra o estado do serviço para o contratante |
 | 3. O contratante verifica o estado do serviço | - |
 | - | 4. Encerra o fluxo |
-| - | - |
-| - | - |
 
 ### Prototipo
