@@ -28,4 +28,5 @@
 | - | 8. O sistema dá fim à solicitação |
 
 ### Prototipo
-![image](https://user-images.githubusercontent.com/108551966/193828659-9405aae2-c9ba-4fe3-bea9-40cb2421166d.png)
+![image](https://user-images.githubusercontent.com/108551966/193828821-418e4534-62e3-403e-99e9-adec18235e73.png)
+
