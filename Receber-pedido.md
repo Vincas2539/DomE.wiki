@@ -14,12 +14,9 @@
 ### Fluxo Principal
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
-| - | 1. O sistema encaminha a solicitação de um pedido realizado para os prestadores recebido do UC001 |
+| - | 1. O sistema encaminha a solicitação de um pedido realizado para o prestador|
 | 2. O ator verifica o serviço e precifica de acordo com os seus parâmetros | - |
-| - | 3. O sistema recebe a precificação do prestador<br> 4. Filtra os preços e volta para o UC001 |
-| - | 5. O sistema envia para o ator que a sua proposta foi aceita, juntamente das informações do contratante |
-| 6. O ator recebe a notificação de que o serviço foi aceito<br> 7. Realiza o serviço para o contratante<br> 8. Indica que o serviço foi finalizado | - |
-| - | 9. O sistema recebe a indicação de serviço finalizado, de ambas as partes, e paga o prestador<br> 10. Encerra o fluxo |
+| - | 3. O sistema recebe a precificação do prestador |
 
 ### Fluxo alternativo - Passo 6 
 | **Ações do ator** | **Ações do sistema** |
