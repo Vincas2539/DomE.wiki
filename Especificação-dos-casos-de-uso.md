@@ -1,10 +1,10 @@
 **Cenarios de casos de uso**: <br>
 
 * Thales Torres: <br>
-  [Enviar pedido - Contratante](https://github.com/Vincas2539/DomE/wiki/Enviar-pedido-de-servi%C3%A7o)
+  [Enviar pedidos de serviços à aplicação - Contratante](https://github.com/Vincas2539/DomE/wiki/Enviar-pedido-de-servi%C3%A7o)
 
 * Vincenzo Alberice: <br>
-  [Receber pedido - Prestador](https://github.com/Vincas2539/DomE/wiki/Receber-pedido)
+  [Receber pedido de serviço e precifica o serviço - Prestador](https://github.com/Vincas2539/DomE/wiki/Receber-pedido)
 
 * Victor Fernandes: <br>
-  [Verificar estado do serviço - Contratante](https://github.com/Vincas2539/DomE/wiki/Verificar-estado-do-servi%C3%A7o)
+  [Verificar estado dos serviços - Contratante](https://github.com/Vincas2539/DomE/wiki/Verificar-estado-do-servi%C3%A7o)
