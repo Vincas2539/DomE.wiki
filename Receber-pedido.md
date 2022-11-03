@@ -16,13 +16,12 @@
 | ------------- | ------------- |
 | - | 1. O sistema encaminha a solicitação de um pedido realizado para o prestador|
 | 2. O ator verifica o serviço e precifica de acordo com os seus parâmetros | - |
-| - | 3. O sistema recebe a precificação do prestador |
+| - | 3. O sistema recebe a precificação do prestador e encerra o fluxo |
 
-### Fluxo alternativo - Passo 6 
+### Fluxo alternativo - Passo 2 
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
-| 6. O ator recebe a notificação de que outro prestador foi aceito | - |
-| - | 7. Sistema volta para o passo 1 ou encerra o fluxo |
+| 2. O ator recusa o serviço e encerra o fluxo | - |
 
 ### Prototipo
 https://www.figma.com/file/VlAyOcwtVU7UukwR5juzhw/Receber-pedido?node-id=0%3A1
