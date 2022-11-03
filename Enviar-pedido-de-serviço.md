@@ -2,7 +2,7 @@
 
 | Identificador | UC001 |
 | ------------- | ------------- |
-| Nome | Solicitar serviço |
+| Nome | Enviar pedidos de serviços à aplicação |
 | Atores | Contratante  |
 | Sumário | O contratante solicita um serviço |
 | Complexidade | Alta |
