@@ -2,7 +2,7 @@
 
 | **Identificador** | **UC002** |
 | ------------- | ------------- |
-| **Nome** | Receber pedidos |
+| **Nome** | Receber pedido de serviço e precifica o serviço |
 | **Atores** | Prestador |
 | **Sumário** | O prestador recebe o pedido de serviço e precifica |
 | **Complexidade** | Alta |
