@@ -14,19 +14,9 @@
 ### Fluxo Principal
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
-| 1. O contratante solicita um serviço | - |
-| - | 2. O sistema recebe a solicitação de serviço<br> 3. O sistema encaminha a solicitação para diversos prestadores<br> 4. O sistema espera a resposta do UC002<br> 5. O sistema envia o preço do serviço para o contratante |
-| 6. O contratante recebe o preço do serviço<br> 7. O contratante aceita o preço do serviço<br> 8. O contratante envia o pagamento do serviço ao sistema | - |
-| - | 9. O sistema recebe o pagamento do serviço |
-| 10. O contratante sinaliza o término do serviço | - |
-| - | 11. O sistema dá fim à solicitação<br> 12. Encerra o fluxo
+| 1. O contratante solicita um serviço, escolhendo o endereço, tipo de serviço e cômodo, além de colocar fotos. | - |
+| - | 2. O sistema recebe a solicitação de serviço e encerra o fluxo.
 
-### Fluxo alternativo - Passo 7 
-| Ações do contratante | Ações do sistema |
-| ------------- | ------------- |
-| 7. O contratante nega o preço do serviço | - |
-| - | 8. O sistema dá fim à solicitação |
-
-### Prototipo
+### Protótipo
 https://www.figma.com/file/N80qu3BKlRgummij4REP0t/Enviar-pedido?node-id=0%3A1
 
