@@ -26,7 +26,6 @@
 | :---: | :---: | --- |
 | Enviar pedidos de serviços à aplicação | Contratante | O contratante envia um pedido detalhado com imagem para o aplicativo e aguarda os prestadores responderem com os preços que desejam receber |
 | Verificar estados dos serviços | Contratante | O contratante pode verificar o estado do pedido atual para ver se já foi respondido pelos prestadores com os valores |
-| Mapeamento da casa | Contratante | O usuário deve mapear a sua casa para poder selecionar o comodo ao contratar um serviço |
 | Ver o histórico de serviços contratados | Contratante | O usuário também pode verificar os serviços que foram prestados e finalizados |
 | Receber pedido de serviço e precifica o serviço | Prestador | Vários prestadores recebem o pedido de serviço e precificam de acordo com seus critérios |
 | Verificar estado dos serviços | Prestador | Os prestadores podem verificar se os serviços que foram precificados, foram aceitos ou recusados |
