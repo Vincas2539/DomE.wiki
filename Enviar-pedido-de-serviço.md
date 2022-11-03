@@ -9,7 +9,7 @@
 | Pré condições  | O usuário deve estar logado no sistema |
 | Pós condições  | Não há |
 | Pontos de inclusão | Não há  |
-| Pontos de extensão | UC002 |
+| Pontos de extensão | Não há |
 
 ### Fluxo Principal
 | Ações do contratante | Ações do sistema |
