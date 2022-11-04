@@ -7,12 +7,14 @@
 * Contratante:
   * Enviar pedidos de serviços à aplicação;
   * Verificar o estado dos serviços;
+  * Escolher um valor para o serviço;
   * Ver histórico de serviços contratados.
 
 * Prestador de serviço:
   * Receber o pedido de serviço e precifica;
   * Verificar o estado dos serviços;
   * Ver o histórico de serviços prestados.
+
 
 ## Dicionário de dados
 **Atores**
@@ -26,6 +28,7 @@
 | :---: | :---: | --- |
 | Enviar pedidos de serviços à aplicação | Contratante | O contratante envia um pedido detalhado com imagem para o aplicativo e aguarda os prestadores responderem com os preços que desejam receber |
 | Verificar estados dos serviços | Contratante | O contratante pode verificar o estado do pedido atual para ver se já foi respondido pelos prestadores com os valores |
+| Escolher um valor para o serviço | Contratante | O usuário recebe diversos valores do sistema e escolhe o que mais convém |
 | Ver o histórico de serviços contratados | Contratante | O usuário também pode verificar os serviços que foram prestados e finalizados |
 | Receber e precificar pedido | Prestador | Vários prestadores recebem o pedido de serviço e precificam de acordo com seus critérios |
 | Verificar estado dos serviços | Prestador | Os prestadores podem verificar se os serviços que foram precificados, foram aceitos ou recusados |
