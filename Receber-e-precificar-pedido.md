@@ -24,7 +24,7 @@
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | 2. O ator recebe e verifica e recusa o serviço | - |
-| - | 3. O sistema notifica que o serviço foi recusado e encerra ofluxo |
+| - | 3. O sistema notifica que o serviço foi recusado, retorna ao menu e encerra ofluxo |
 
 <br><br>
 ## Prototipação
