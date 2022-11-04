@@ -7,4 +7,4 @@
   [Receber pedido de serviço e precifica o serviço - Prestador](https://github.com/Vincas2539/DomE/wiki/Receber-pedido)
 
 * Victor Fernandes: <br>
-  [Verificar estado dos serviços - Contratante](https://github.com/Vincas2539/DomE/wiki/Verificar-estado-do-servi%C3%A7o)
+  [Escolher um valor para o serviço - Contratante](https://github.com/Vincas2539/DomE/wiki/Verificar-estado-do-servi%C3%A7o)
