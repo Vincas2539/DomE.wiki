@@ -6,7 +6,7 @@
 | **_Atores_** | Contratante |
 | **_Sumário_** | O usuário recebe diversos valores do sistema e escolhe o que mais convém |
 | **_Complexidade_** | Média |
-| **_Pré condições_** | O usuário deve ter feito uma solicitação de serviço anterior |
+| **_Pré condições_** | O usuário deve estar logado no sistema e ter feito uma solicitação de serviço anterior |
 | **_Pós condições_** | Escolha de um valor enviada para o sistema |
 | **_Pontos de inclusão_** | Não há |
 | **_Pontos de extensão_** | Não há |
