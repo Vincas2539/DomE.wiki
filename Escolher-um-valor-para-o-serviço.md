@@ -18,11 +18,17 @@
 | 2. O ator escolhe um dos valores | - |
 | - | 3. O sistema recebe o valor escolhido e encerra o fluxo |
 
-### Fluxo Alternativo - Passo 2 (Fluxo Principal)
+### Fluxo Alternativo 1 - Passo 2 (Fluxo Principal)
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
 | 2. O ator recusa todos os valores | - |
 | - | 3. O sistema pergunta se o ator deseja cancelar o pedido ou aguardar mais preços |
+| 4. O ator escolhe aguardar mais preços | - |
+| - | 5. O sistema recebe a solicitação, reune mais valores e retorna para o passo 1 do fluxo principal |
+
+### Fluxo Alternativo 2 - Passo 4 (Fluxo Alternativo 1)
+| **_Ações do ator_** | **_Ações do sistema_** |
+| ------------- | ------------- |
 | 4. O ator escolhe cancelar o pedido | - |
 | - | 5. O sistema recebe a solicitação, cancela o pedido e encerra o fluxo |
 
