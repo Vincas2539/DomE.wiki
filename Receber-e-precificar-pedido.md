@@ -1,8 +1,8 @@
-### Caso de Uso Receber pedido - Visão Prestador
+### Caso de Uso Receber e precificar pedido - Visão Prestador
 
 | **Identificador** | **UC002** |
 | ------------- | ------------- |
-| **Nome** | Receber pedido de serviço e precifica o serviço |
+| **Nome** | Receber e precificar pedido |
 | **Atores** | Prestador |
 | **Sumário** | O prestador recebe o pedido de serviço e precifica |
 | **Complexidade** | Alta |
