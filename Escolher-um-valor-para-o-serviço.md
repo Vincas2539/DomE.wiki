@@ -9,14 +9,13 @@
 | **_Pré condições_** | O usuário deve estar logado no sistema e ter feito uma solicitação de serviço anterior |
 | **_Pós condições_** | Escolha de um valor enviada para o sistema |
 | **_Pontos de inclusão_** | Não há |
-| **_Pontos de extensão_** | Não há |
+| **_Pontos de extensão_** | UC004 - Pagar dinheiro para o sistema |
 
 ### Fluxo Principal
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
 | - | 1. O sistema mostra diversos valores para o serviço solicitado |
-| 2. O ator escolhe um dos valores | - |
-| - | 3. O sistema recebe o valor escolhido e encerra o fluxo |
+| 2. O ator escolhe um dos valores e da inicio ao UC004 | - |
 
 ### Fluxo Alternativo 1 - Passo 2 (Fluxo Principal)
 | **_Ações do ator_** | **_Ações do sistema_** |
@@ -32,5 +31,16 @@
 | 4. O ator escolhe cancelar o pedido | - |
 | - | 5. O sistema recebe a solicitação, cancela o pedido e encerra o fluxo |
 
-### Prototipo
-https://www.figma.com/file/N80qu3BKlRgummij4REP0t/Enviar-pedido?node-id=0%3A1
+## Prototipo
+### Fluxo Principal
+| **O sistema mostra os valores para o serviço** |
+| :-------------: |
+| Finalizar no figma e incluir |
+
+### Fluxos Alternativos
+| **O sistema pergunta se o ator deseja cancelar<br> o pedido ou aguardar mais preços** |
+| :-------------: |
+| <img alt="Preços recusados" src="https://user-images.githubusercontent.com/108551966/200055891-85b7b687-4874-4c28-8963-4de6131d2a41.png" width=200px> |
+
+
+
