@@ -15,13 +15,21 @@
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
 | - | 1. O sistema encaminha a solicitação de um pedido realizado para o prestador|
-| 2. O ator verifica o serviço e precifica de acordo com os seus parâmetros | - |
-| - | 3. O sistema recebe a precificação do prestador e encerra o fluxo |
+| 2. O ator recebe e verifica e aceita o serviço | - |
+| - | 3. O sistema solicita o orçamento do pedido |
+| 4. O ator precifica o serviço e confirma o envio para o sistema | - |
+| - | 2. O sistema recebe a precificação do prestador e encerra o fluxo |
 
 ### Fluxo alternativo - Passo 2 
 | **Ações do ator** | **Ações do sistema** |
 | ------------- | ------------- |
-| 2. O ator recusa o serviço e encerra o fluxo | - |
+| 2. O ator recebe e verifica e recusa o serviço | - |
+| - | 3. O sistema notifica que o serviço foi recusado e encerra ofluxo |
+
 
 ### Prototipo
-https://www.figma.com/file/VlAyOcwtVU7UukwR5juzhw/Receber-pedido?node-id=0%3A1
+|2. Recebe e verifica o serviço| 3. Precifica o serviço |
+| ------------- | ------------- |
+|<img alt="Recebe serviço" src="https://user-images.githubusercontent.com/108551966/200006383-e4292b19-c035-4899-8ec0-fe35c47f5d98.png" width=200px>| <img alt="Precifica serviço" src="https://user-images.githubusercontent.com/108551966/200006376-079bfb64-1e76-41b2-b674-684ee55a89f3.png" width=200px> |
+
+
