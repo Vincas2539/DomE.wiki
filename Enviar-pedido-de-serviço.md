@@ -7,7 +7,7 @@
 | Sumário | O contratante solicita um serviço |
 | Complexidade | Alta |
 | Pré condições  | O usuário deve estar logado no sistema |
-| Pós condições  | Não há |
+| Pós condições  | Enviar uma solicitação de pedido para o sistema |
 | Pontos de inclusão | Não há  |
 | Pontos de extensão | Não há |
 
