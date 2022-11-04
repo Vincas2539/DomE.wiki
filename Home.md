@@ -8,6 +8,7 @@ geral sobre o projeto.
 
 ### Páginas da wiki
 # Sumário
+# Sumário
 1. [**Descrição da aplicação**](https://github.com/Vincas2539/DomE/wiki/A-aplica%C3%A7%C3%A3o#descri%C3%A7%C3%A3o)<br>
 2. [**Equipe**](https://github.com/Vincas2539/DomE/wiki/Equipe)<br>
 3. [**Entendendo o cenário de negócio da aplicação**](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o)<br>
@@ -19,5 +20,5 @@ geral sobre o projeto.
 4.3. [Diagrama dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#diagrama-dos-casos-de-uso)<br>
 5. [**Especificação dos casos de uso**](https://github.com/Vincas2539/DomE/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)<br>
 5.1. [UC001 - Enviar pedido de serviço](https://github.com/Vincas2539/DomE/wiki/Enviar-pedido-de-servi%C3%A7o)<br>
-5.2. [UC002 - Receber pedido e precificar](https://github.com/Vincas2539/DomE/wiki/Receber-pedido)<br>
-5.3. [UC003 - Verificar estado do serviço](https://github.com/Vincas2539/DomE/wiki/Verificar-estado-do-servi%C3%A7o)<br>
+5.2. [UC002 - Receber e precificar pedido](https://github.com/Vincas2539/DomE/wiki/Receber-e-precificar-pedido)<br>
+5.3. [UC003 - Escolher valor para o pedido](https://github.com/Vincas2539/DomE/wiki/Escolher-um-valor-para-o-servi%C3%A7o)<br>
