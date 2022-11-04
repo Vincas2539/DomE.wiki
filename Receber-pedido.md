@@ -26,10 +26,16 @@
 | 2. O ator recebe e verifica e recusa o serviço | - |
 | - | 3. O sistema notifica que o serviço foi recusado e encerra ofluxo |
 
-
-### Prototipo
-|2. Recebe e verifica o serviço| 3. Precifica o serviço |
+<br><br>
+## Prototipação
+### Fluxo Principal
+|2. Recebe e aceita o serviço| 3. Precifica o serviço |
 | ------------- | ------------- |
 |<img alt="Recebe serviço" src="https://user-images.githubusercontent.com/108551966/200006383-e4292b19-c035-4899-8ec0-fe35c47f5d98.png" width=200px>| <img alt="Precifica serviço" src="https://user-images.githubusercontent.com/108551966/200006376-079bfb64-1e76-41b2-b674-684ee55a89f3.png" width=200px> |
+
+## Fluxo Alternativo
+|2. Recebe e recusa o serviço| 3. Notificação do serviço recusado |
+| ------------- | ------------- |
+|<img alt="Recebe serviço" src="https://user-images.githubusercontent.com/108551966/200006383-e4292b19-c035-4899-8ec0-fe35c47f5d98.png" width=200px>| <img alt="Pedido recusado" src="https://user-images.githubusercontent.com/108551966/200007650-7da608c9-380a-4f49-9875-cf546c2d6820.png" width=200px> |
 
 
