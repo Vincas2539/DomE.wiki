@@ -1,0 +1,30 @@
+### Caso de Uso Escolher um valor para o serviço - Visão Contratante
+
+| **_Identificador_** | _**UC003**_ |
+| ------------- | ------------- |
+| **_Nome_** | Escolher um valor para o serviço |
+| **_Atores_** | Contratante |
+| **_Sumário_** | O usuário recebe diversos valores do sistema e escolhe o que mais convém |
+| **_Complexidade_** | Média |
+| **_Pré condições_** | O usuário deve ter feito uma solicitação de serviço anterior |
+| **_Pós condições_** | Escolha de um valor enviada para o sistema |
+| **_Pontos de inclusão_** | Não há |
+| **_Pontos de extensão_** | Não há |
+
+### Fluxo Principal
+| **_Ações do ator_** | **_Ações do sistema_** |
+| ------------- | ------------- |
+| - | 1. O sistema mostra diversos valores para o serviço solicitado |
+| 2. O ator escolhe um dos valores | - |
+| - | 3. O sistema recebe o valor escolhido e encerra o fluxo |
+
+### Fluxo Alternativo - Passo 2 (Fluxo Principal)
+| **_Ações do ator_** | **_Ações do sistema_** |
+| ------------- | ------------- |
+| 2. O ator recusa todos os valores | - |
+| - | 3. O sistema pergunta se o ator deseja cancelar o pedido ou aguardar mais preços |
+| 4. O ator escolhe cancelar o pedido | - |
+| - | 5. O sistema recebe a solicitação, cancela o pedido e encerra o fluxo |
+
+### Prototipo
+https://www.figma.com/file/N80qu3BKlRgummij4REP0t/Enviar-pedido?node-id=0%3A1
