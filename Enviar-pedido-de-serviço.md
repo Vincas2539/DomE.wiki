@@ -14,7 +14,7 @@
 ### Fluxo Principal
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
-| 1. O contratante solicita entre agendar um serviço ou pedi-lo na hora. <br> 2. O contratante escolhe o endereço, tipo de serviço e cômodo, além de colocar fotos do serviço requisitado. | - |
+| 1. O contratante escolhe entre agendar um serviço ou pedi-lo na hora. <br> 2. O contratante escolhe o endereço, tipo de serviço e cômodo, além de colocar fotos do serviço requisitado. | - |
 | - | 3. O sistema recebe a solicitação de serviço e encerra o fluxo.
 
 ## Prototipação
