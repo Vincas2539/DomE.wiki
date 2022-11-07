@@ -14,8 +14,8 @@
 ### Fluxo Principal
 | Ações do contratante | Ações do sistema |
 | ------------- | ------------- |
-| 1. O contratante solicita um serviço, escolhendo o endereço, tipo de serviço e cômodo, além de colocar fotos. | - |
-| - | 2. O sistema recebe a solicitação de serviço e encerra o fluxo.
+| 1. O contratante solicita entre agendar um serviço ou pedi-lo na hora. <br> 2. O contratante escolhe o endereço, tipo de serviço e cômodo, além de colocar fotos do serviço requisitado. | - |
+| - | 3. O sistema recebe a solicitação de serviço e encerra o fluxo.
 
 ### Protótipo
 https://www.figma.com/file/N80qu3BKlRgummij4REP0t/Enviar-pedido?node-id=0%3A1
