@@ -20,7 +20,7 @@
 ## Prototipação
 ### Fluxo Principal
 | **1. O ator escolhe agenda o serviço** | **2. O ator insere os dados do serviço** | **3. O sistema recebe o pedido e acaba o fluxo** |
-| :-------------: | :-------------: |
+| :-------------: | :-------------: | :-------------: |
 |![image](https://user-images.githubusercontent.com/83013510/200403312-582b22e3-ac5b-4dab-8c91-22e36f75f266.png)|![image](https://user-images.githubusercontent.com/83013510/200403531-8442ce75-43e0-4cc0-a9ff-a5f8367acd9d.png)|![image](https://user-images.githubusercontent.com/83013510/200404449-90d7376c-6006-45c3-879e-10085c65096e.png)|
 
 
