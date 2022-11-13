@@ -12,3 +12,4 @@
 5.1. [UC001 - Enviar pedido de serviço](https://github.com/Vincas2539/DomE/wiki/Enviar-pedido-de-servi%C3%A7o)<br>
 5.2. [UC002 - Receber e precificar pedido](https://github.com/Vincas2539/DomE/wiki/Receber-e-precificar-pedido)<br>
 5.3. [UC003 - Escolher valor para o serviço](https://github.com/Vincas2539/DomE/wiki/Escolher-um-valor-para-o-servi%C3%A7o)<br>
+6. [Diagrama de classes](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio)
