@@ -8,8 +8,8 @@
 | **_Complexidade_** | Média |
 | **_Pré condições_** | O usuário deve estar logado no sistema e ter feito uma solicitação de serviço anterior |
 | **_Pós condições_** | Escolha de um valor enviada para o sistema |
-| **_Pontos de inclusão_** | Não há |
-| **_Pontos de extensão_** | UC004 - Pagar dinheiro para o sistema |
+| **_Pontos de inclusão_** | UC004 - Pagar serviço |
+| **_Pontos de extensão_** | Nâo há |
 
 ### Fluxo Principal
 | **_Ações do ator_** | **_Ações do sistema_** |
