@@ -35,12 +35,11 @@
 ### Fluxo Principal
 | **O sistema mostra os valores para o serviço** |
 | :-------------: |
-| Finalizar no figma e incluir |
+| <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543213-989a3591-2c26-489b-af87-b0091cedf593.png" width=200px> |
 
 ### Fluxos Alternativos
 | **O sistema pergunta se o ator deseja cancelar<br> o pedido ou aguardar mais preços** |
 | :-------------: |
 | <img alt="Preços recusados" src="https://user-images.githubusercontent.com/108551966/200055891-85b7b687-4874-4c28-8963-4de6131d2a41.png" width=200px> |
-
 
 
