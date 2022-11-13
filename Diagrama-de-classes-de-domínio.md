@@ -3,9 +3,9 @@
 - Usuário:
   - Contratante;
   - Prestador;
-- Serviço;
+- Pedido;
 - Endereço;
-- Tipo de serviço;
+- Serviço;
 - Orçamento.
 
 # Diagrama de classes
@@ -22,5 +22,40 @@
 | CPF | CPF do usuário |
 | Telefone | Telefone de contato do usuário |
 
-## 
 
+## Pedido
+- O Pedido é a classe que representa o pedido efetuado pelo contratante, e realizado pelo prestador.
+
+| Atributos | Descrição |
+| :---------: | --------- |
+| Valor | Valor denominado para o serviço |
+| Status | Etapa de realização do serviço |
+| Serviço | Indica qual o tipo de serviço, será herdado da classe "Tipo de serviço" |
+| Endereço | Endereço onde o serviço será realizado, selecionado pelo contratante |
+
+
+## Endereço
+- O endereço é a classe relacionada ao contratante, que armazena os possíveis endereços à realizar pedidos.
+
+| Atributos | Descrição |
+| :---------: | --------- |
+| CEP | CEP do endereço |
+| Número | Número do endereço |
+| Complemento | Complemento do endereço |
+
+
+## Serviço
+- O Tipo de serviço é a classe que especifica qual ou quais serviços serão realizados dentro do pedido.
+
+| Atributos | Descrição |
+| :---------: | --------- |
+| Tipo | Tipo de serviço selecionado para tal pedido |
+| Cômodo | Cômodo a ser realizado o serviço |
+
+
+## Orçamento
+- O Orçamento é a classe relacionada aos valores indicados, pelos prestadores, ao serviço.
+
+| Atributos | Descrição |
+| :---------: | --------- |
+| Valor | Valor para o serviço |
