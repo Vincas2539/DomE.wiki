@@ -35,7 +35,7 @@
 ### Fluxo Principal
 | **O sistema mostra os valores para o serviço** |
 | :-------------: |
-| <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543213-989a3591-2c26-489b-af87-b0091cedf593.png" width=200px> |
+| <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543848-afca1b5b-e741-4c71-bb0a-e1ea02bea5b9.png" width=200px> |
 
 ### Fluxos Alternativos
 | **O sistema pergunta se o ator deseja cancelar<br> o pedido ou aguardar mais preços** |
