@@ -2,19 +2,19 @@
 
 | **_Identificador_** | _**UC003**_ |
 | ------------- | ------------- |
-| **_Nome_** | Escolher um valor para o serviço |
+| **_Nome_** | Escolher um valor para o pedido |
 | **_Atores_** | Contratante |
 | **_Sumário_** | O usuário recebe diversos valores do sistema e escolhe o que mais convém |
 | **_Complexidade_** | Média |
 | **_Pré condições_** | O usuário deve estar logado no sistema e ter feito uma solicitação de serviço anterior |
 | **_Pós condições_** | Escolha de um valor enviada para o sistema |
-| **_Pontos de inclusão_** | UC004 - Pagar serviço |
+| **_Pontos de inclusão_** | UC004 - Pagar pedido |
 | **_Pontos de extensão_** | Nâo há |
 
 ### Fluxo Principal
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
-| - | 1. O sistema mostra diversos valores para o serviço solicitado |
+| - | 1. O sistema mostra diversos valores para o pedido solicitado |
 | 2. O ator escolhe um dos valores e da inicio ao UC004 | - |
 
 ### Fluxo Alternativo 1 - Passo 2 (Fluxo Principal)
@@ -33,7 +33,7 @@
 
 ## Prototipo
 ### Fluxo Principal
-| **O sistema mostra os valores para o serviço** |
+| **O sistema mostra os valores para o pedido** |
 | :-------------: |
 | <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543848-afca1b5b-e741-4c71-bb0a-e1ea02bea5b9.png" width=200px> |
 
