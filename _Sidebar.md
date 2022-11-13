@@ -13,3 +13,6 @@
 5.2. [UC002 - Receber e precificar pedido](https://github.com/Vincas2539/DomE/wiki/Receber-e-precificar-pedido)<br>
 5.3. [UC003 - Escolher valor para o pedido](https://github.com/Vincas2539/DomE/wiki/Escolher-um-valor-para-o-pedido)<br>
 6. [Diagrama de classes](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio)
+6.1 [Substantivos utilizados](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#substantivos-utilizados)
+6.2 [Diagrama de classes](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#diagrama-de-classes)
+6.3 [Dicionário](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#dicion%C3%A1rio)
