@@ -5,6 +5,7 @@
 
 ## Listagem dos processos de cada ator
 * Contratante:
+  * Pagar serviço
   * Enviar pedidos de serviços à aplicação;
   * Verificar o estado dos serviços;
   * Escolher um valor para o serviço;
