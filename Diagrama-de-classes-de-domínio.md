@@ -9,7 +9,7 @@
 - Orçamento.
 
 # Diagrama de classes
-![image](https://user-images.githubusercontent.com/108551966/201549319-f87562ef-b204-4e81-9b59-4a11d318b752.png)
+![image](https://user-images.githubusercontent.com/108551966/202048462-9931b8d6-d596-4e8c-b5e2-ae2983597b55.png)
 
 # Dicionário
 
