@@ -14,22 +14,23 @@
 ### Fluxo Principal
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
-| - | 1. O sistema mostra diversos valores para o pedido solicitado |
-| 2. O ator escolhe um dos orçamentos e da início ao UC004 | - |
+| 1. O ator verifica os orçamentos recebidos | - |
+| - | 2. O sistema mostra diversos valores para o pedido solicitado |
+| 3. O ator escolhe um dos orçamentos e da início ao UC004 | - |
 
-### Fluxo Alternativo 1 - Passo 2 (Fluxo Principal)
+### Fluxo Alternativo 1 - Passo 3 (Fluxo Principal)
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
-| 2. O ator recusa todos os valores | - |
-| - | 3. O sistema pergunta se o ator deseja cancelar o pedido ou aguardar mais preços |
-| 4. O ator escolhe aguardar mais preços | - |
-| - | 5. O sistema recebe a solicitação, reune mais valores e retorna para o passo 1 do fluxo principal |
+| 3. O ator recusa todos os valores | - |
+| - | 4. O sistema pergunta se o ator deseja cancelar o pedido ou aguardar mais preços |
+| 5. O ator escolhe aguardar mais preços | - |
+| - | 6. O sistema recebe a solicitação, reune mais valores e retorna para o passo 1 do fluxo principal |
 
-### Fluxo Alternativo 2 - Passo 4 (Fluxo Alternativo 1)
+### Fluxo Alternativo 3 - Passo 4 (Fluxo Alternativo 1)
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
-| 4. O ator escolhe cancelar o pedido | - |
-| - | 5. O sistema recebe a solicitação, cancela o pedido e encerra o fluxo |
+| 5. O ator escolhe cancelar o pedido | - |
+| - | 6. O sistema recebe a solicitação, cancela o pedido e encerra o fluxo |
 
 ## Prototipo
 ### Fluxo Principal
