@@ -25,4 +25,8 @@ geral sobre o projeto.
 6.1 [Substantivos utilizados](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#substantivos-utilizados)<br>
 6.2 [Diagrama de classes](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#diagrama-de-classes)<br>
 6.3 [Dicionário](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#dicion%C3%A1rio)<br>
-6.4 [Multiplicidades](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#multiplicidades)
+6.4 [Multiplicidades](https://github.com/Vincas2539/DomE/wiki/Diagrama-de-classes-de-dom%C3%ADnio#multiplicidades)<br>
+7. [Diagramas de sequência](https://github.com/Vincas2539/DomE/wiki/Diagramas-de-sequ%C3%AAncia-dos-casos-de-uso)<br>
+7.1 [Enviar pedidos de serviço à aplicação](https://github.com/Vincas2539/DomE/wiki/DS-Enviar-pedido-de-servi%C3%A7o)<br>
+7.2 [Receber e precificar pedido](https://github.com/Vincas2539/DomE/wiki/DS---Receber-e-precificar-pedido)<br>
+7.3 [Escolher um valor para o pedido](https://github.com/Vincas2539/DomE/wiki/DS-Escolher-um-valor-para-o-pedido)<br>
