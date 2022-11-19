@@ -15,7 +15,7 @@
 | **_Ações do ator_** | **_Ações do sistema_** |
 | ------------- | ------------- |
 | - | 1. O sistema mostra diversos valores para o pedido solicitado |
-| 2. O ator escolhe um dos valores e da inicio ao UC004 | - |
+| 2. O ator escolhe um dos orçamentos e da início ao UC004 | - |
 
 ### Fluxo Alternativo 1 - Passo 2 (Fluxo Principal)
 | **_Ações do ator_** | **_Ações do sistema_** |
