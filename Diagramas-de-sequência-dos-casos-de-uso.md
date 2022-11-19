@@ -6,5 +6,5 @@
 * Vincenzo Alberice: <br>
     [Receber e precificar pedido - Prestador]()
 
-*Victor Fernandes:<br>
+*Victor Fernandes: <br>
     [Escolher um valor para o pedido - Contratante]()
