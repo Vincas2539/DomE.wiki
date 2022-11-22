@@ -1,4 +1,4 @@
-## Identificado os atores
+## Identificando os atores
 * Contratante
 * Prestador de serviço
 
