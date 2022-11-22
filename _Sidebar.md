@@ -5,7 +5,7 @@
 3.1. [Atividades do negócio](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o#atividades-do-neg%C3%B3cio)<br>
 3.2. [Modelo do negócio](https://github.com/Vincas2539/DomE/wiki/Entendendo-o-cen%C3%A1rio-de-neg%C3%B3cio-da-aplica%C3%A7%C3%A3o#modelo-do-neg%C3%B3cio)<br>
 4. [**Construção do diagrama dos casos de uso**](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso)<br>
-4.1. [Identificado os atores](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#identificado-os-atores)<br>
+4.1. [Identificando os atores](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#identificado-os-atores)<br>
 4.2. [Listagem dos processos de cada ator](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#listagem-dos-processos-de-cada-ator)<br>
 4.3. [Diagrama dos casos de uso](https://github.com/Vincas2539/DomE/wiki/Constru%C3%A7%C3%A3o-do-diagrama-dos-casos-de-uso#diagrama-dos-casos-de-uso)<br>
 5. [**Especificação dos casos de uso**](https://github.com/Vincas2539/DomE/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)<br>
