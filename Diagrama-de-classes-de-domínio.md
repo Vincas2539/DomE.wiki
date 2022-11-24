@@ -1,8 +1,6 @@
 # Substantivos utilizados
 ## Para a criação das classes analisamos o nosso cenário de negócio e separamos os substantivos:
 - Usuário:
-  - Contratante;
-  - Prestador;
 - Pedido;
 - Endereço;
 - Serviço;
