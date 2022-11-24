@@ -38,10 +38,8 @@
 ### Fluxo Principal
 | **O sistema mostra os valores para o pedido** | **O usuário paga o valor do orçamento selecionado** |
 | :-------------: | :-------------: |
-| <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543848-afca1b5b-e741-4c71-bb0a-e1ea02bea5b9.png" width=200px> | <img alt="Pagamento" src="https://user-images.githubusercontent.com/83013510/203845119-6e223f45-970c-4e7f-a286-f8e0bc05641f.png" width=200px> |
+| <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543848-afca1b5b-e741-4c71-bb0a-e1ea02bea5b9.png" width=200px> | <img alt="Pagamento" src="https://user-images.githubusercontent.com/108551966/203846330-d6de607b-dd2b-4bf6-8a0a-03721d270022.png" width=200px> |
 
-| ![image]() |
- 
 
 ### Fluxos Alternativos
 | **O sistema pergunta se o ator deseja cancelar<br> o pedido ou aguardar mais preços** |
