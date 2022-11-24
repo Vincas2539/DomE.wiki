@@ -41,7 +41,7 @@
 
 
 ## Diagrama dos casos de uso
-![image](https://user-images.githubusercontent.com/83013510/201549845-cbd2a859-8d80-416f-a27b-55aa88d389cc.png)
+![image](https://user-images.githubusercontent.com/83013510/203845610-48480065-9c26-4351-8c96-d175cebb16fc.png)
 
 
 
