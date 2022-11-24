@@ -7,8 +7,8 @@
 | **_Sumário_** | O usuário recebe diversos valores do sistema e escolhe o que mais convém |
 | **_Complexidade_** | Média |
 | **_Pré condições_** | O usuário deve estar logado no sistema e ter feito uma solicitação de serviço anterior |
-| **_Pós condições_** | Escolha de um valor enviada para o sistema |
-| **_Pontos de inclusão_** | UC004 - Pagar pedido |
+| **_Pós condições_** | O sistema recebe o pagamento |
+| **_Pontos de inclusão_** | Não há |
 | **_Pontos de extensão_** | Nâo há |
 
 ### Fluxo Principal
@@ -16,7 +16,9 @@
 | ------------- | ------------- |
 | 1. O ator verifica os orçamentos recebidos | - |
 | - | 2. O sistema mostra diversos valores para o pedido solicitado |
-| 3. O ator escolhe um dos orçamentos e da início ao UC004 | - |
+| 3. O ator escolhe um dos orçamentos | - |
+| 4. O ator paga para o sistema, o valor do orçamento escolhido | - |
+| - | 5. O sistema recebe o pagamento e aguarda a finalização do pedido |
 
 ### Fluxo Alternativo 1 - Passo 3 (Fluxo Principal)
 | **_Ações do ator_** | **_Ações do sistema_** |
@@ -34,11 +36,11 @@
 
 ## Prototipo
 ### Fluxo Principal
-| **O sistema mostra os valores para o pedido** |
-| :-------------: |
-| <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543848-afca1b5b-e741-4c71-bb0a-e1ea02bea5b9.png" width=200px> | 
-| ** O ** |
-| ![image](https://user-images.githubusercontent.com/83013510/203845119-6e223f45-970c-4e7f-a286-f8e0bc05641f.png) |
+| **O sistema mostra os valores para o pedido** | ** O usuário paga o valor do orçamento selecionado ** |
+| :-------------: | :-------------: |
+| <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543848-afca1b5b-e741-4c71-bb0a-e1ea02bea5b9.png" width=200px> | <img alt="Pagamento" src="https://user-images.githubusercontent.com/83013510/203845119-6e223f45-970c-4e7f-a286-f8e0bc05641f.png" width=200px> |
+
+| ![image]() |
  
 
 ### Fluxos Alternativos
