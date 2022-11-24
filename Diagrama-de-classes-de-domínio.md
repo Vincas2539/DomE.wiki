@@ -12,7 +12,7 @@
 # Dicionário
 
 ## Usuário
-- O usuário é a classe pai dos diferentes possíveis tipos de usuário, que são, contratante e prestador.
+- Usuário é a classe que representativa de um usuário, podendo-o ser prestador ou contratante
 
 | Atributos | Descrição |
 | :---------: | --------- |
@@ -61,9 +61,9 @@
 
 # Multiplicidades
 - O Pedido deve ser solicitado por apenas um contratante e realizado por apenas um prestador. Porém o contratante pode solicitar vários pedidos e o prestador também pode realizar vários pedidos;
-- Um pedido terá varios orçamentos, enviados por vários prestadores;
+- Vários usuários podem prestar ou contratar vários serviços;
+- Um pedido terá vários orçamentos, enviados por vários prestadores;
 - Um pedido terá apenas um serviço e um endereço;
-- Um contratante pode ter vários endereços, um por pedido;
 - O prestador e o contratante são filhas da classe Usuário.
 
 
