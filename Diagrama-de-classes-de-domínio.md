@@ -31,11 +31,11 @@
 | Valor | Valor denominado para o serviço |
 | Status | Etapa de realização do serviço |
 | Serviço | Indica qual o tipo de serviço, será herdado da classe "Tipo de serviço" |
-| Endereço | Endereço onde o serviço será realizado, selecionado pelo contratante |
+| Endereço | Endereço onde o serviço será realizado |
 
 
 ## Endereço
-- O endereço é a classe relacionada ao contratante, que armazena os possíveis endereços à realizar pedidos.
+- O endereço é a classe relacionada ao pedido, que armazena o endereço selecionado para o pedido.
 
 | Atributos | Descrição |
 | :---------: | --------- |
