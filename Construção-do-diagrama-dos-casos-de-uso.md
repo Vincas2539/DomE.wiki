@@ -31,8 +31,8 @@
 | Verificar estados dos pedidos | Contratante | O contratante pode verificar o estado do pedido atual para ver se já foi respondido pelos prestadores com os valores |
 | Escolher um valor para o pedido | Contratante | O usuário recebe diversos valores do sistema e escolhe o que mais convém |
 | Ver o histórico de pedidos contratados | Contratante | O usuário também pode verificar os pedidos que foram prestados e finalizados |
-| Finalizar Serviço | Contratante | O usuário indica que o serviço foi finalizado |
 | Receber e precificar pedido | Prestador | Vários prestadores recebem o pedido de serviço e precificam de acordo com seus critérios |
+| Finalizar Serviço | Prestador | O usuário indica que o serviço foi finalizado |
 | Verificar estado dos pedidos | Prestador | Os prestadores podem verificar se os pedidos que foram precificados, foram aceitos ou recusados |
 | Ver o histórico de pedidos realizados | Prestador | O usuário também pode verificar os pedidos que foram prestados e finalizados |
 
