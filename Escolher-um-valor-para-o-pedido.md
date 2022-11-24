@@ -37,6 +37,7 @@
 | **O sistema mostra os valores para o pedido** |
 | :-------------: |
 | <img alt="Valores recebidos" src="https://user-images.githubusercontent.com/108551966/201543848-afca1b5b-e741-4c71-bb0a-e1ea02bea5b9.png" width=200px> | 
+| ** O ** |
 | ![image](https://user-images.githubusercontent.com/83013510/203845119-6e223f45-970c-4e7f-a286-f8e0bc05641f.png) |
  
 
