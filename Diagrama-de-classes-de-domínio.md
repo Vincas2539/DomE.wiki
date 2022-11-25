@@ -64,9 +64,10 @@
 # Multiplicidades
 - O Pedido é feito por um usuário. Porém o usuário pode fazer vários pedidos;
 - Um usuário pode prestar vários serviços, e um serviço pode ser prestado por vários usuários;
-- Um pedido terá vários orçamentos, enviado por vários usuários;
+- Um pedido terá vários orçamentos, enviado por vários usuários. Os orçamentos se relacionam com apenas um pedido;
 - Um pedido terá apenas um serviço e um endereço;
-- 
+- O endereço pode se relacionar com vários pedidos;
+
 
 
 
