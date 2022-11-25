@@ -7,7 +7,7 @@
 | **Sumário** | O prestador recebe o pedido de serviço e precifica |
 | **Complexidade** | Alta |
 | **Pré condições**  | Não pode estar realizando um serviço, ou ter um serviço agendado <br>para o mesmo horário, e o usuário deve estar logado no sistema |
-| **Pós condições**  | Envia o valor para o prestador |
+| **Pós condições**  | Envia o valor para o sistema |
 | **Pontos de inclusão** | Não há |
 | **Pontos de extensão** | Não há |
 
