@@ -1,3 +1,3 @@
 # Diagrama de sequência
 
-![image](https://user-images.githubusercontent.com/108551966/202874141-c4ed41fa-561d-45da-aacb-5ce419ac0b10.png)
+![Escolhe Valor](https://user-images.githubusercontent.com/108551966/203876460-6b029854-20fc-4246-95b7-63a8b1a52cd8.png)
