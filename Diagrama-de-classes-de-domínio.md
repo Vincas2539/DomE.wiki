@@ -14,7 +14,7 @@
 # Dicionário
 
 ## Usuário
-- Usuário é a classe que representativa de um usuário, podendo-o ser prestador ou contratante
+- Usuário é a classe representativa de um usuário, podendo-o ser prestador ou contratante
 
 | Atributos | Descrição |
 | :---------: | --------- |
