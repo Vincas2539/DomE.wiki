@@ -62,10 +62,11 @@
 
 
 # Multiplicidades
-- O Pedido deve ser solicitado por apenas um contratante e realizado por apenas um prestador. Porém o contratante pode solicitar vários pedidos e o prestador também pode realizar vários pedidos;
-- Vários usuários podem prestar ou contratar vários serviços;
-- Um pedido terá vários orçamentos, enviados por vários prestadores;
+- O Pedido é feito por um usuário. Porém o usuário pode fazer vários pedidos;
+- Um usuário pode prestar vários serviços, e um serviço pode ser prestado por vários usuários;
+- Um pedido terá vários orçamentos, enviado por vários usuários;
 - Um pedido terá apenas um serviço e um endereço;
-- O prestador e o contratante são filhas da classe Usuário.
+- 
+
 
 
