@@ -45,7 +45,7 @@
 
 
 ## Serviço
-- O Tipo de serviço é a classe que especifica qual ou quais serviços serão realizados dentro do pedido.
+- A classe serviço é relacionada com a classe usuário para quando o usuário for prestar serviços, ela determina quais serviços ele deseja prestar. De mesmo modo, o serviço é a classe que especifica qual ou quais serviços serão realizados dentro do pedido.
 
 | Atributos | Descrição |
 | :---------: | --------- |
