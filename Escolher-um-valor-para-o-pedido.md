@@ -17,7 +17,7 @@
 | 1. O ator verifica os orçamentos recebidos | - |
 | - | 2. O sistema mostra diversos valores para o pedido solicitado |
 | 3. O ator escolhe um dos orçamentos | - |
-| 4. O ator paga para o sistema, o valor do orçamento escolhido | - |
+| 4. O ator paga para o sistema o valor do orçamento escolhido | - |
 | - | 5. O sistema recebe o pagamento e aguarda a finalização do pedido |
 
 ### Fluxo Alternativo 1 - Passo 3 (Fluxo Principal)
