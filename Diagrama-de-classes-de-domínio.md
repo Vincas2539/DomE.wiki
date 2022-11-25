@@ -67,6 +67,7 @@
 - Um pedido terá vários orçamentos, enviado por vários usuários. Os orçamentos se relacionam com apenas um pedido;
 - Um pedido terá apenas um serviço e um endereço;
 - O endereço pode se relacionar com vários pedidos;
+- O serviço pode estar contido em vários pedidos.
 
 
 
