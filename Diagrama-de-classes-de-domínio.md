@@ -7,7 +7,8 @@
 - Orçamento.
 
 # Diagrama de classes
-![image](https://user-images.githubusercontent.com/108551966/203848186-402f39c3-2351-4958-b0a2-84b5ab5a9ed9.png)
+![Diagrama de classes](https://user-images.githubusercontent.com/108551966/203877845-10b3f6ae-6077-4f5c-a727-ee8d33badb5f.png)
+
 
 # Dicionário
 
