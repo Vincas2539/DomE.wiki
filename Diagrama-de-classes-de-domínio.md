@@ -54,7 +54,7 @@
 
 
 ## Orçamento
-- O Orçamento é a classe relacionada aos valores indicados, pelos prestadores, ao serviço.
+- O Orçamento é a classe relacionada ao pedido, que armazena os valores indicados pelos prestadores do serviço. De mesmo modo, ela se relaciona ao usuário, no qual, quando for um prestador, indica um valor para o serviço.
 
 | Atributos | Descrição |
 | :---------: | --------- |
