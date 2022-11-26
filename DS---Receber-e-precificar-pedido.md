@@ -1,6 +1,7 @@
 # Diagrama de sequencia
 
-![Receber](https://user-images.githubusercontent.com/108551966/204068209-0e81b78b-e1ff-40ea-a27c-ec0e64635c30.png)
+![Receber](https://user-images.githubusercontent.com/108551966/204068308-38d19b59-99d0-4d81-b9e0-e4b427d7597c.png)
+
 
 
 
