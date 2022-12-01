@@ -8,7 +8,7 @@
 
 # Diagrama de classes
 
-![Diagrama de classes](https://user-images.githubusercontent.com/108551966/204068332-f8f820c6-1dce-4702-96d9-eb77cb79d853.png)
+![Diagrama de classes](https://user-images.githubusercontent.com/108551966/205070907-800ab32f-b84f-4c9e-8697-6200b1797595.png)
 
 # Dicionário
 
